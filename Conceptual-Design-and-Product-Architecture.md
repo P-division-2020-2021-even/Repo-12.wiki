@@ -1,3 +1,4 @@
+#2.1 Establishing Functions
 |Sl.no|Function|
 |-----|--------|
 |1|Refilling the ink|
